@@ -323,11 +323,11 @@ export function OrderDetailPanel({
             We are a small studio and answer every note ourselves.
           </p>
           <a
-            href="mailto:hello@papernest.com"
+            href="mailto:hello@sanyo.com"
             className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-forest hover:text-clay-dark"
           >
             <Mail className="size-3.5" />
-            hello@papernest.com
+            hello@sanyo.com
           </a>
         </div>
       </aside>

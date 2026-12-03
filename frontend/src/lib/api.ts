@@ -1,7 +1,7 @@
 import axios, { AxiosError, type InternalAxiosRequestConfig } from 'axios'
 
-export const REFRESH_KEY = 'papernest_refresh'
-export const GUEST_KEY = 'papernest_guest_token'
+export const REFRESH_KEY = 'sanyo_refresh'
+export const GUEST_KEY = 'sanyo_guest_token'
 
 let accessToken: string | null = null
 let refreshPromise: Promise<string | null> | null = null
@@ -104,7 +104,7 @@ api.interceptors.response.use(
         original.headers.set('Authorization', `Bearer ${token}`)
         return api(original)
       }
-      window.dispatchEvent(new Event('papernest:auth-expired'))
+      window.dispatchEvent(new Event('sanyo:auth-expired'))
     }
     return Promise.reject(error)
   },

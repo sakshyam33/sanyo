@@ -61,11 +61,11 @@ function AdminNav({
           to="/admin"
           onClick={onNavigate}
           className="flex items-center gap-2.5"
-          aria-label="PaperNest studio dashboard"
+          aria-label="Sanyo studio dashboard"
         >
           <LogoMark className="size-9" />
           <span className="flex flex-col leading-none">
-            <span className="font-display text-lg font-semibold">PaperNest</span>
+            <span className="font-display text-lg font-semibold">Sanyo</span>
             <span
               className={cn(
                 'mt-1 text-[0.52rem] font-bold uppercase tracking-[0.24em]',
@@ -227,7 +227,7 @@ export function AdminLayout() {
               </button>
               <div>
                 <p className="text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ink-soft/70">
-                  PaperNest studio
+                  Sanyo studio
                 </p>
                 <h1 className="font-display text-lg font-semibold leading-tight text-ink">
                   {title}
@@ -262,7 +262,7 @@ export function AdminLayout() {
         </main>
 
         <footer className="px-4 pb-6 text-center text-[0.65rem] text-ink-soft/60 sm:px-6 lg:px-8">
-          PaperNest Studio · custom inventory & order dashboard · demo data
+          Sanyo Studio · custom inventory & order dashboard · demo data
         </footer>
       </div>
     </div>

@@ -28,7 +28,7 @@ export function AuthShell({
           <Link to="/" className="inline-flex items-center gap-2.5">
             <LogoMark className="size-9" />
             <span className="font-display text-xl font-semibold text-ink">
-              PaperNest
+              Sanyo
             </span>
           </Link>
 
@@ -50,7 +50,7 @@ export function AuthShell({
         <div className="relative hidden min-h-[560px] lg:block">
           <ProductImage
             src={image}
-            alt="PaperNest stationery"
+            alt="Sanyo stationery"
             className="absolute inset-0 h-full w-full"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-dark/95 via-forest-dark/35 to-forest-dark/10" />
@@ -60,7 +60,7 @@ export function AuthShell({
               “The things you touch every day should feel considered.”
             </p>
             <p className="mt-3 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-cream/60">
-              The PaperNest studio
+              The Sanyo studio
             </p>
             <ul className="mt-6 space-y-2.5">
               {[

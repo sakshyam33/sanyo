@@ -98,7 +98,7 @@ export function AccountProfilePage() {
         </span>
         <div className="min-w-0 flex-1">
           <h2 className="font-display text-2xl font-semibold text-ink">
-            {user?.full_name || 'PaperNest friend'}
+            {user?.full_name || 'Sanyo friend'}
           </h2>
           <p className="mt-0.5 flex items-center gap-1.5 text-xs text-ink-soft">
             <Mail className="size-3.5" />
@@ -174,7 +174,7 @@ export function AccountProfilePage() {
               className="mt-0.5 size-4 accent-forest"
             />
             <span className="text-xs leading-relaxed text-ink-soft">
-              Send me the PaperNest letter — new arrivals, studio notes, and small
+              Send me the Sanyo letter — new arrivals, studio notes, and small
               rituals, twice a month.
             </span>
           </label>

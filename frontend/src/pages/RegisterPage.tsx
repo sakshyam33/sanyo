@@ -187,7 +187,7 @@ export function RegisterPage() {
             className="mt-0.5 size-4 accent-forest"
           />
           <span className="text-xs leading-relaxed text-ink-soft">
-            Send me the PaperNest letter — new arrivals and studio notes, twice a
+            Send me the Sanyo letter — new arrivals and studio notes, twice a
             month. No noise.
           </span>
         </label>

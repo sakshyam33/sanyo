@@ -16,7 +16,7 @@ const helpLinks = [
   { label: 'Shipping & returns', to: '/#help' },
   { label: 'Our story', to: '/#story' },
   { label: 'Care guide', to: '/#help' },
-  { label: 'Contact the studio', to: 'mailto:hello@papernest.com' },
+  { label: 'Contact the studio', to: 'mailto:hello@sanyo.com' },
 ]
 
 export function Footer() {
@@ -148,18 +148,18 @@ export function Footer() {
               )}
             </ul>
             <a
-              href="mailto:hello@papernest.com"
+              href="mailto:hello@sanyo.com"
               className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cream/80 hover:text-cream"
             >
               <Mail className="size-4" />
-              hello@papernest.com
+              hello@sanyo.com
             </a>
           </div>
         </div>
 
         <div className="grid gap-8 border-b border-cream/10 py-10 md:grid-cols-2 md:items-center">
           <div>
-            <p className="eyebrow text-sage">The PaperNest letter</p>
+            <p className="eyebrow text-sage">The Sanyo letter</p>
             <h2 className="mt-2 font-display text-2xl font-semibold text-cream">
               A quiet note, twice a month.
             </h2>
@@ -172,7 +172,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-4 py-7 text-[0.72rem] text-cream/45 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} PaperNest Studio. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Sanyo Studio. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded border border-cream/15 px-2 py-0.5">Visa</span>
             <span className="rounded border border-cream/15 px-2 py-0.5">Mastercard</span>

@@ -73,7 +73,7 @@ export function AdminCustomersPage() {
   const exportCsv = () => {
     if (!data?.results.length) return
     downloadCsv(
-      'papernest-customers.csv',
+      'sanyo-customers.csv',
       data.results.map((customer) => ({
         name: customer.full_name,
         email: customer.email,
@@ -187,7 +187,7 @@ export function AdminCustomersPage() {
                         </span>
                         <div className="min-w-0">
                           <p className="max-w-[220px] truncate font-semibold text-ink">
-                            {customer.full_name || 'PaperNest friend'}
+                            {customer.full_name || 'Sanyo friend'}
                           </p>
                           <p className="flex items-center gap-1 text-[0.62rem] text-ink-soft">
                             <Mail className="size-2.5" />

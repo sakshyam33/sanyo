@@ -120,7 +120,7 @@ export function CheckoutPage() {
   }
 
   const fillDemoCard = () => {
-    setCardName(fullName || 'PaperNest Customer')
+    setCardName(fullName || 'Sanyo Customer')
     setCardNumber('4242 4242 4242 4242')
     setCardExpiry('12/30')
     setCardCvc('123')

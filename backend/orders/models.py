@@ -9,7 +9,7 @@ from django.utils import timezone
 def generate_order_number():
     stamp = timezone.localdate().strftime("%Y%m%d")
     suffix = secrets.token_hex(3).upper()
-    return f"PN-{stamp}-{suffix}"
+    return f"SY-{stamp}-{suffix}"
 
 
 class Order(models.Model):

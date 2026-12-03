@@ -1,6 +1,6 @@
-# PaperNest
+# Sanyo
 
-PaperNest is a complete demo stationery store: a warm, responsive React
+Sanyo is a complete demo stationery store: a warm, responsive React
 storefront, a Django REST API, and a custom studio-admin dashboard for products,
 orders, inventory, customers and sales analytics. Payments are simulated — no
 real card is ever charged.
@@ -126,7 +126,11 @@ products, 3 customers, the demo admin, addresses and (on the first run) 13
 orders with inventory ledger history. Pass `--no-orders` to skip order history.
 
 This workspace runs a project-local PostgreSQL cluster on port `5433` with its
-socket in `/tmp/papernest-pg`. If that cluster is stopped:
+socket in `/tmp/papernest-pg`. The database name, role and socket keep the
+original `papernest` identifiers so the existing dataset keeps working; they
+are internal and unrelated to the storefront branding.
+
+If that cluster is stopped:
 
 ```bash
 mkdir -p /tmp/papernest-pg
@@ -171,8 +175,8 @@ dashboard.
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Studio admin | `admin@papernest.com` | `Admin@12345` |
-| Customer | `customer@papernest.com` | `Customer@12345` |
+| Studio admin | `admin@sanyo.com` | `Admin@12345` |
+| Customer | `customer@sanyo.com` | `Customer@12345` |
 
 The login screen has one-click buttons that fill either demo account. Other
 seeded customers are `noah@example.com` and `aisha@example.com`; their

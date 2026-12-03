@@ -27,7 +27,7 @@ export function ProductImage({
         <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[radial-gradient(circle_at_30%_20%,rgba(220,230,215,0.9),transparent_55%),linear-gradient(135deg,#f5efe4,#e6d9c4)] text-forest/40">
           <ImageOff className="size-7" />
           <span className="text-[0.65rem] font-semibold uppercase tracking-[0.18em]">
-            PaperNest
+            Sanyo
           </span>
         </div>
       ) : (

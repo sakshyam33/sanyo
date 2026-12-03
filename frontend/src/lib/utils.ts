@@ -78,7 +78,7 @@ export function getErrorMessage(error: unknown): string {
     }
     if (error.code === 'ECONNABORTED') return 'The request timed out. Please try again.'
     if (!error.response) {
-      return 'Cannot reach the PaperNest server. Is the backend running?'
+      return 'Cannot reach the Sanyo server. Is the backend running?'
     }
     return `Request failed (${error.response.status}).`
   }

@@ -209,7 +209,7 @@ export function AccountOrdersPage() {
       <div className="mt-6 rounded-2xl border border-dashed border-ink/15 bg-white/40 px-4 py-3 text-center text-[0.7rem] text-ink-soft">
         Need to change an order?{' '}
         <a
-          href="mailto:hello@papernest.com"
+          href="mailto:hello@sanyo.com"
           className="font-semibold text-forest hover:underline"
         >
           Write to the studio

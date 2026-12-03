@@ -34,7 +34,7 @@ export function RequireAdmin() {
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">
             Your account does not have administrator access. If you believe this
-            is a mistake, contact the PaperNest team.
+            is a mistake, contact the Sanyo team.
           </p>
           <div className="mt-6 flex justify-center gap-2">
             <LinkButton to="/" variant="primary">

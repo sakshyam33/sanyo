@@ -41,7 +41,7 @@ async function mergeGuestCart() {
   } catch {
     // A failed merge should never block sign-in. The user's cart still loads.
   }
-  window.dispatchEvent(new Event('papernest:cart-changed'))
+  window.dispatchEvent(new Event('sanyo:cart-changed'))
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -77,10 +77,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setLoading(false)
       clearTokens()
     }
-    window.addEventListener('papernest:auth-expired', onExpired)
+    window.addEventListener('sanyo:auth-expired', onExpired)
     return () => {
       active = false
-      window.removeEventListener('papernest:auth-expired', onExpired)
+      window.removeEventListener('sanyo:auth-expired', onExpired)
     }
   }, [])
 
@@ -111,7 +111,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     localStorage.removeItem(GUEST_KEY)
     setAccessToken(null)
     setUser(null)
-    window.dispatchEvent(new Event('papernest:cart-changed'))
+    window.dispatchEvent(new Event('sanyo:cart-changed'))
   }, [])
 
   const refreshUser = useCallback(async () => {

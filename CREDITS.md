@@ -1,4 +1,4 @@
-# PaperNest Demo Image Credits
+# Sanyo Demo Image Credits
 
 The demo catalog uses openly licensed photographs from Openverse sources
 (StockSnap and Rawpixel, all CC0) plus one locally generated mock-up.
@@ -36,7 +36,7 @@ does not require it.
 | deckle-note-cards | `deckle-note-cards.jpg` | Eucalyptus blank tag | Unknown | CC0 | [rawpixel](https://www.rawpixel.com/image/3284027/free-photo-image-tag-gift-card-eucalyptus) |
 | walnut-desk-tray | `walnut-desk-tray.jpg` | Free brownies, coffee, sunflowers, wooden | Unknown | CC0 | [rawpixel](https://www.rawpixel.com/image/5924021/photo-image-public-domain-sunflower-wooden) |
 | ceramic-pen-pot | `ceramic-pen-pot.jpg` | Pens Cup | Martin Philpot | CC0 | [stocksnap](https://stocksnap.io/photo/pens-cup-B6A5Y019CX) |
-| felt-desk-mat | `felt-desk-mat.jpg` | Generated felt desk mat mock-up | PaperNest demo | Generated for this demo |  |
+| felt-desk-mat | `felt-desk-mat.jpg` | Generated felt desk mat mock-up | Sanyo demo | Generated for this demo |  |
 | brass-page-clips | `brass-page-clips.jpg` | Paper clip, stationery | Unknown | CC0 | [rawpixel](https://www.rawpixel.com/image/6033989/photo-image-white-background-public-domain-clip) |
 
 ## Notes

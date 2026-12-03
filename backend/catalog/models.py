@@ -42,7 +42,7 @@ class Product(models.Model):
     name = models.CharField(max_length=200)
     slug = models.SlugField(max_length=240, unique=True, db_index=True)
     sku = models.CharField(max_length=64, unique=True, db_index=True)
-    brand = models.CharField(max_length=120, default="PaperNest")
+    brand = models.CharField(max_length=120, default="Sanyo")
     category = models.ForeignKey(
         Category, on_delete=models.PROTECT, related_name="products"
     )

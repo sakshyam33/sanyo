@@ -156,7 +156,7 @@ export function AdminSalesPage() {
   const exportReport = () => {
     if (!data) return
     downloadCsv(
-      `papernest-sales-${data.start}-to-${data.end}.csv`,
+      `sanyo-sales-${data.start}-to-${data.end}.csv`,
       series.map((point) => ({
         date: point.date,
         label: point.label,

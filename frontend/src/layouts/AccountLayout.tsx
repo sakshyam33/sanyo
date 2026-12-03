@@ -45,7 +45,7 @@ export function AccountLayout() {
               </span>
               <div className="min-w-0">
                 <p className="truncate text-sm font-semibold text-ink">
-                  {user?.full_name || 'PaperNest friend'}
+                  {user?.full_name || 'Sanyo friend'}
                 </p>
                 <p className="truncate text-xs text-ink-soft">{user?.email}</p>
               </div>
@@ -85,7 +85,7 @@ export function AccountLayout() {
             <p className="text-xs font-semibold text-forest">A small note</p>
             <p className="mt-1.5 text-xs leading-relaxed text-ink-soft">
               Orders are packed on weekdays and usually leave the studio within
-              24 hours. Questions? Write to hello@papernest.com.
+              24 hours. Questions? Write to hello@sanyo.com.
             </p>
           </div>
         </aside>

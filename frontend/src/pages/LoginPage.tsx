@@ -56,7 +56,7 @@ export function LoginPage() {
       subtitle="Your wishlist, orders, and saved addresses are waiting where you left them."
       footer={
         <p>
-          New to PaperNest?{' '}
+          New to Sanyo?{' '}
           <Link
             to={`/register${next ? `?next=${encodeURIComponent(next)}` : ''}`}
             className="font-semibold text-forest hover:text-clay-dark"
@@ -135,22 +135,22 @@ export function LoginPage() {
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
           <button
             type="button"
-            onClick={() => fill('customer@papernest.com', 'Customer@12345')}
+            onClick={() => fill('customer@sanyo.com', 'Customer@12345')}
             className="rounded-xl border border-ink/15 bg-white/80 px-3 py-2 text-left transition hover:border-forest/40 hover:bg-sage-light/50"
           >
             <span className="block text-xs font-semibold text-ink">Customer</span>
             <span className="mt-0.5 block truncate text-[0.62rem] text-ink-soft">
-              customer@papernest.com
+              customer@sanyo.com
             </span>
           </button>
           <button
             type="button"
-            onClick={() => fill('admin@papernest.com', 'Admin@12345')}
+            onClick={() => fill('admin@sanyo.com', 'Admin@12345')}
             className="rounded-xl border border-ink/15 bg-white/80 px-3 py-2 text-left transition hover:border-forest/40 hover:bg-sage-light/50"
           >
             <span className="block text-xs font-semibold text-ink">Studio admin</span>
             <span className="mt-0.5 block truncate text-[0.62rem] text-ink-soft">
-              admin@papernest.com
+              admin@sanyo.com
             </span>
           </button>
         </div>

@@ -1,4 +1,4 @@
-"""End-to-end API tests for the PaperNest backend.
+"""End-to-end API tests for the Sanyo backend.
 
 Run with:
     venv/bin/python backend/manage.py test tests -v 2
@@ -39,7 +39,7 @@ class BaseAPITestCase(TestCase):
         self.product = self.make_product(
             name="Test Fountain Pen",
             slug="test-fountain-pen",
-            sku="PN-T-001",
+            sku="SY-T-001",
             price="10.00",
             stock_quantity=10,
             min_stock_level=3,
@@ -68,7 +68,7 @@ class BaseAPITestCase(TestCase):
         values = {
             "name": "Test Product",
             "slug": "test-product",
-            "sku": "PN-T-999",
+            "sku": "SY-T-999",
             "category": self.category,
             "short_description": "A test product",
             "description": "A product used by the automated test suite.",
@@ -134,7 +134,7 @@ class BaseAPITestCase(TestCase):
         shipping = Decimal("0.00") if subtotal >= Decimal("75.00") else Decimal("6.95")
         order = Order.objects.create(
             user=user,
-            order_number=f"PN-TEST-{suffix}",
+            order_number=f"SY-TEST-{suffix}",
             email=user.email,
             phone="+977 9800000000",
             shipping_name=user.full_name,
@@ -468,26 +468,26 @@ class CatalogTests(BaseAPITestCase):
         self.draft = self.make_product(
             name="Draft Notebook",
             slug="draft-notebook",
-            sku="PN-T-002",
+            sku="SY-T-002",
             status=Product.Status.DRAFT,
         )
         self.archived = self.make_product(
             name="Archived Notebook",
             slug="archived-notebook",
-            sku="PN-T-003",
+            sku="SY-T-003",
             status=Product.Status.ARCHIVED,
         )
         self.out_of_stock = self.make_product(
             name="Out of Stock Marker",
             slug="out-of-stock-marker",
-            sku="PN-T-004",
+            sku="SY-T-004",
             price="4.00",
             stock_quantity=0,
         )
         self.low_stock = self.make_product(
             name="Low Stock Pencil",
             slug="low-stock-pencil",
-            sku="PN-T-005",
+            sku="SY-T-005",
             price="2.00",
             stock_quantity=2,
             min_stock_level=5,
@@ -506,10 +506,10 @@ class CatalogTests(BaseAPITestCase):
         featured = self.make_product(
             name="Featured Journal",
             slug="featured-journal",
-            sku="PN-T-006",
+            sku="SY-T-006",
             price="25.00",
             is_featured=True,
-            brand="PaperNest Atelier",
+            brand="Sanyo Atelier",
         )
         response = self.client.get("/api/products/?search=atelier")
         self.assertEqual([row["slug"] for row in response.data["results"]], ["featured-journal"])
@@ -606,14 +606,14 @@ class CartTests(BaseAPITestCase):
         self.out_of_stock = self.make_product(
             name="Sold Out",
             slug="sold-out",
-            sku="PN-T-010",
+            sku="SY-T-010",
             stock_quantity=0,
         )
         self.assertEqual(self.add_to_cart(self.out_of_stock).status_code, 400)
         self.draft = self.make_product(
             name="Draft Item",
             slug="draft-item",
-            sku="PN-T-011",
+            sku="SY-T-011",
             status=Product.Status.DRAFT,
         )
         self.assertEqual(self.add_to_cart(self.draft).status_code, 400)
@@ -623,7 +623,7 @@ class CartTests(BaseAPITestCase):
         expensive = self.make_product(
             name="Large Desk Mat",
             slug="large-desk-mat",
-            sku="PN-T-012",
+            sku="SY-T-012",
             price="70.00",
             stock_quantity=5,
         )
@@ -673,7 +673,7 @@ class CartTests(BaseAPITestCase):
         limited = self.make_product(
             name="Limited Edition",
             slug="limited-edition",
-            sku="PN-T-013",
+            sku="SY-T-013",
             stock_quantity=3,
         )
         self.guest()
@@ -1045,7 +1045,7 @@ class InventoryTests(BaseAPITestCase):
         low = self.make_product(
             name="Low Stock Item",
             slug="low-stock-item",
-            sku="PN-T-LOW",
+            sku="SY-T-LOW",
             stock_quantity=2,
             min_stock_level=5,
         )
@@ -1060,9 +1060,9 @@ class InventoryTests(BaseAPITestCase):
             "/api/admin/products/",
             {
                 "name": "New Notebook",
-                "sku": "PN-T-NEW",
+                "sku": "SY-T-NEW",
                 "category_id": self.category.id,
-                "brand": "PaperNest",
+                "brand": "Sanyo",
                 "short_description": "Fresh notebook",
                 "description": "A brand new notebook for the catalog.",
                 "price": "18.00",
@@ -1075,7 +1075,7 @@ class InventoryTests(BaseAPITestCase):
             format="json",
         )
         self.assertEqual(response.status_code, 201, response.data)
-        product = Product.objects.get(sku="PN-T-NEW")
+        product = Product.objects.get(sku="SY-T-NEW")
         self.assertEqual(product.stock_quantity, 7)
         ledger = InventoryTransaction.objects.get(product=product)
         self.assertEqual(ledger.adjustment_type, InventoryTransaction.Type.STOCK_RECEIVED)
@@ -1089,7 +1089,7 @@ class InventoryTests(BaseAPITestCase):
             "/api/admin/products/",
             {
                 "name": "Duplicate SKU",
-                "sku": "pn-t-001",
+                "sku": "sy-t-001",
                 "category_id": self.category.id,
                 "description": "Should fail.",
                 "price": "10.00",
@@ -1102,7 +1102,7 @@ class InventoryTests(BaseAPITestCase):
             "/api/admin/products/",
             {
                 "name": "Bad Compare",
-                "sku": "PN-T-BAD",
+                "sku": "SY-T-BAD",
                 "category_id": self.category.id,
                 "description": "Compare price too low.",
                 "price": "20.00",
@@ -1160,13 +1160,13 @@ class AnalyticsTests(BaseAPITestCase):
         self.out_of_stock = self.make_product(
             name="Empty Item",
             slug="empty-item",
-            sku="PN-T-EMPTY",
+            sku="SY-T-EMPTY",
             stock_quantity=0,
         )
         self.low_stock = self.make_product(
             name="Almost Empty",
             slug="almost-empty",
-            sku="PN-T-ALMOST",
+            sku="SY-T-ALMOST",
             stock_quantity=1,
             min_stock_level=3,
         )

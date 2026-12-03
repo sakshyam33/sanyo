@@ -55,7 +55,7 @@ function emptyForm(): ProductFormState {
   return {
     name: '',
     sku: '',
-    brand: 'PaperNest',
+    brand: 'Sanyo',
     categoryId: '',
     status: 'active',
     isFeatured: false,
@@ -236,7 +236,7 @@ export function AdminProductsPage() {
     const body = new FormData()
     body.append('name', form.name.trim())
     body.append('sku', form.sku.trim())
-    body.append('brand', form.brand.trim() || 'PaperNest')
+    body.append('brand', form.brand.trim() || 'Sanyo')
     body.append('category_id', form.categoryId)
     body.append('status', form.status)
     body.append('is_featured', String(form.isFeatured))
@@ -560,7 +560,7 @@ export function AdminProductsPage() {
               value={form.sku}
               onChange={(event) => update('sku', event.target.value.toUpperCase())}
               className="field-input font-mono text-xs uppercase"
-              placeholder="PN-XXX-000"
+              placeholder="SY-XXX-000"
               required
             />
           </Field>

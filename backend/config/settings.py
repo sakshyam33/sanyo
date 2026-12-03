@@ -1,4 +1,4 @@
-"""Django settings for the PaperNest backend.
+"""Django settings for the Sanyo backend.
 
 Configuration is environment-driven. See ../.env.example for the full list of
 supported variables. Secrets are never committed to the repository.
@@ -180,7 +180,7 @@ SIMPLE_JWT = {
 }
 
 EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
-DEFAULT_FROM_EMAIL = "PaperNest <hello@papernest.test>"
+DEFAULT_FROM_EMAIL = "Sanyo <hello@sanyo.test>"
 
 # Basic production hardening, activated only when DEBUG is off.
 if not DEBUG:

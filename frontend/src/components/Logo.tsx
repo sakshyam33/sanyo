@@ -6,7 +6,7 @@ export function LogoMark({ className }: { className?: string }) {
     <svg
       viewBox="0 0 40 40"
       role="img"
-      aria-label="PaperNest mark"
+      aria-label="Sanyo mark"
       className={cn('size-10', className)}
     >
       <rect width="40" height="40" rx="13" fill="#2f5548" />
@@ -49,7 +49,7 @@ export function Logo({
     <Link
       to="/"
       className={cn('group flex items-center gap-2.5', className)}
-      aria-label="PaperNest home"
+      aria-label="Sanyo home"
     >
       <LogoMark className="transition-transform duration-500 group-hover:-rotate-3" />
       <span className="flex flex-col leading-none">
@@ -59,7 +59,7 @@ export function Logo({
             tone === 'light' ? 'text-cream' : 'text-ink',
           )}
         >
-          PaperNest
+          Sanyo
         </span>
         {!compact && (
           <span

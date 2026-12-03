@@ -107,7 +107,7 @@ export function AdminOrdersPage() {
   const exportCsv = () => {
     if (!data?.results.length) return
     downloadCsv(
-      'papernest-orders.csv',
+      'sanyo-orders.csv',
       data.results.map((order) => ({
         order: order.order_number,
         date: formatDate(order.created_at),

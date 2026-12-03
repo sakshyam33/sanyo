@@ -39,7 +39,7 @@ class OrderStatusHistorySerializer(serializers.ModelSerializer):
 
     def get_changed_by_name(self, obj):
         if not obj.changed_by:
-            return "PaperNest"
+            return "Sanyo"
         return obj.changed_by.display_name
 
 

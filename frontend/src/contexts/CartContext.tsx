@@ -57,11 +57,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
       void fetchCart()
     }
     const onOpen = () => setDrawerOpen(true)
-    window.addEventListener('papernest:cart-changed', onChanged)
-    window.addEventListener('papernest:cart-open', onOpen)
+    window.addEventListener('sanyo:cart-changed', onChanged)
+    window.addEventListener('sanyo:cart-open', onOpen)
     return () => {
-      window.removeEventListener('papernest:cart-changed', onChanged)
-      window.removeEventListener('papernest:cart-open', onOpen)
+      window.removeEventListener('sanyo:cart-changed', onChanged)
+      window.removeEventListener('sanyo:cart-open', onOpen)
     }
   }, [fetchCart])
 

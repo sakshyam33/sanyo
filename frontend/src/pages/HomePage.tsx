@@ -161,7 +161,7 @@ export function HomePage() {
             <div className="absolute right-0 top-0 w-[58%] rotate-[2deg] overflow-hidden rounded-[2rem] border-4 border-cream shadow-soft">
               <ProductImage
                 src={heroImages[1]}
-                alt="Notebooks and journals from the PaperNest collection"
+                alt="Notebooks and journals from the Sanyo collection"
                 className="aspect-[4/5]"
                 eager
               />
@@ -169,7 +169,7 @@ export function HomePage() {
             <div className="animate-float absolute bottom-0 left-0 w-[56%] -rotate-[3deg] overflow-hidden rounded-[1.75rem] border-4 border-cream shadow-soft">
               <ProductImage
                 src={heroImages[0]}
-                alt="Writing instruments from the PaperNest collection"
+                alt="Writing instruments from the Sanyo collection"
                 className="aspect-square"
                 eager
               />
@@ -177,7 +177,7 @@ export function HomePage() {
             <div className="absolute bottom-[16%] right-[2%] w-[38%] rotate-[5deg] overflow-hidden rounded-[1.5rem] border-4 border-cream shadow-lift">
               <ProductImage
                 src={heroImages[2]}
-                alt="Art and craft supplies from PaperNest"
+                alt="Art and craft supplies from Sanyo"
                 className="aspect-[3/4]"
                 eager
               />
@@ -330,7 +330,7 @@ export function HomePage() {
           <Reveal className="relative">
             <ProductImage
               src={categories[1]?.image_url ?? categories[0]?.image_url}
-              alt="A quiet desk arranged with PaperNest notebooks"
+              alt="A quiet desk arranged with Sanyo notebooks"
               className="aspect-[5/4] rounded-[1.5rem]"
             />
             <div className="absolute -bottom-4 -right-3 hidden w-56 rotate-2 rounded-2xl border border-ink/10 bg-cream p-4 shadow-soft sm:block lg:-right-5">
@@ -339,7 +339,7 @@ export function HomePage() {
                 “The things you touch every day should feel considered.”
               </p>
               <p className="mt-2 text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-ink-soft">
-                The PaperNest studio
+                The Sanyo studio
               </p>
             </div>
           </Reveal>
@@ -352,7 +352,7 @@ export function HomePage() {
               <span className="italic text-forest">everyday luxury.</span>
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-              PaperNest began with a simple frustration: beautiful stationery was
+              Sanyo began with a simple frustration: beautiful stationery was
               hard to find and harder to keep. So we built a small collection of
               everyday paper goods — the kind you actually use, not save for a
               special occasion.
@@ -427,7 +427,7 @@ export function HomePage() {
             last list, the five quiet minutes before the day begins.”
           </p>
           <p className="mt-6 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-sage/80">
-            The PaperNest studio · Kathmandu
+            The Sanyo studio · Kathmandu
           </p>
           <div className="mt-7">
             <LinkButton to="/shop" variant="secondary" size="md">
@@ -513,7 +513,7 @@ export function HomePage() {
           <div>
             <p className="eyebrow">Stay a while</p>
             <h2 className="mt-2 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
-              The PaperNest letter
+              The Sanyo letter
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">
               New arrivals, studio notes, and small rituals for a slower day.

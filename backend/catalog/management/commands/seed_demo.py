@@ -1,4 +1,4 @@
-"""Seed PaperNest with a realistic demo catalog, accounts and order history.
+"""Seed Sanyo with a realistic demo catalog, accounts and order history.
 
 Usage:
     python manage.py seed_demo
@@ -44,7 +44,7 @@ PRODUCTS = [
     {
         "name": "Forest Fountain Pen",
         "slug": "forest-fountain-pen",
-        "sku": "PN-WR-001",
+        "sku": "SY-WR-001",
         "category": "writing-instruments",
         "brand": "Cedar & Ink",
         "price": "32.00",
@@ -67,9 +67,9 @@ PRODUCTS = [
     {
         "name": "Oakwood Ballpoint Pen Set",
         "slug": "oakwood-ballpoint-set",
-        "sku": "PN-WR-002",
+        "sku": "SY-WR-002",
         "category": "writing-instruments",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "18.50",
         "compare": "22.00",
         "cost": "8.00",
@@ -88,7 +88,7 @@ PRODUCTS = [
     {
         "name": "Sakura Gel Pen Set",
         "slug": "sakura-gel-pens",
-        "sku": "PN-WR-003",
+        "sku": "SY-WR-003",
         "category": "writing-instruments",
         "brand": "Sakura",
         "price": "12.00",
@@ -108,7 +108,7 @@ PRODUCTS = [
     {
         "name": "Graphite Drawing Pencils",
         "slug": "graphite-drawing-pencils",
-        "sku": "PN-WR-004",
+        "sku": "SY-WR-004",
         "category": "writing-instruments",
         "brand": "Derwent",
         "price": "14.50",
@@ -127,7 +127,7 @@ PRODUCTS = [
     {
         "name": "Dual-Tip Brush Marker Set",
         "slug": "brush-marker-set",
-        "sku": "PN-WR-005",
+        "sku": "SY-WR-005",
         "category": "writing-instruments",
         "brand": "Tombow",
         "price": "28.00",
@@ -149,7 +149,7 @@ PRODUCTS = [
     {
         "name": "Pastel Highlighter Set",
         "slug": "pastel-highlighters",
-        "sku": "PN-WR-006",
+        "sku": "SY-WR-006",
         "category": "writing-instruments",
         "brand": "Stabilo",
         "price": "9.50",
@@ -168,9 +168,9 @@ PRODUCTS = [
     {
         "name": "Linen-Bound Journal, Sage",
         "slug": "linen-journal-sage",
-        "sku": "PN-NB-001",
+        "sku": "SY-NB-001",
         "category": "notebooks-journals",
-        "brand": "PaperNest Atelier",
+        "brand": "Sanyo Atelier",
         "price": "24.00",
         "compare": "29.00",
         "cost": "9.50",
@@ -191,9 +191,9 @@ PRODUCTS = [
     {
         "name": "Dot Grid Notebook, Terracotta",
         "slug": "dot-grid-notebook",
-        "sku": "PN-NB-002",
+        "sku": "SY-NB-002",
         "category": "notebooks-journals",
-        "brand": "PaperNest Atelier",
+        "brand": "Sanyo Atelier",
         "price": "16.00",
         "cost": "6.00",
         "stock": 6,
@@ -211,9 +211,9 @@ PRODUCTS = [
     {
         "name": "Weekly Desk Planner 2026",
         "slug": "weekly-desk-planner",
-        "sku": "PN-NB-003",
+        "sku": "SY-NB-003",
         "category": "notebooks-journals",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "22.00",
         "cost": "8.00",
         "stock": 44,
@@ -232,7 +232,7 @@ PRODUCTS = [
     {
         "name": "Kraft Pocket Notebooks (3-Pack)",
         "slug": "kraft-pocket-notebooks",
-        "sku": "PN-NB-004",
+        "sku": "SY-NB-004",
         "category": "notebooks-journals",
         "brand": "Field Notes",
         "price": "11.00",
@@ -252,7 +252,7 @@ PRODUCTS = [
     {
         "name": "Hardcover Sketchbook A4",
         "slug": "hardcover-sketchbook",
-        "sku": "PN-NB-005",
+        "sku": "SY-NB-005",
         "category": "notebooks-journals",
         "brand": "Moleskine",
         "price": "19.50",
@@ -272,7 +272,7 @@ PRODUCTS = [
     {
         "name": "Watercolor Paint Set (24)",
         "slug": "watercolor-paint-set",
-        "sku": "PN-AR-001",
+        "sku": "SY-AR-001",
         "category": "art-craft",
         "brand": "Winsor & Newton",
         "price": "26.00",
@@ -294,7 +294,7 @@ PRODUCTS = [
     {
         "name": "Artist Brush Set (10)",
         "slug": "artist-brush-set",
-        "sku": "PN-AR-002",
+        "sku": "SY-AR-002",
         "category": "art-craft",
         "brand": "Princeton",
         "price": "15.00",
@@ -314,7 +314,7 @@ PRODUCTS = [
     {
         "name": "Washi Tape Collection",
         "slug": "washi-tape-collection",
-        "sku": "PN-AR-003",
+        "sku": "SY-AR-003",
         "category": "art-craft",
         "brand": "MT",
         "price": "13.50",
@@ -334,7 +334,7 @@ PRODUCTS = [
     {
         "name": "Polymer Clay Starter Kit",
         "slug": "polymer-clay-kit",
-        "sku": "PN-AR-004",
+        "sku": "SY-AR-004",
         "category": "art-craft",
         "brand": "Sculpey",
         "price": "21.00",
@@ -353,7 +353,7 @@ PRODUCTS = [
     {
         "name": "Brass Desk Organizer",
         "slug": "brass-desk-organizer",
-        "sku": "PN-OF-001",
+        "sku": "SY-OF-001",
         "category": "office-supplies",
         "brand": "House of Brass",
         "price": "34.00",
@@ -374,9 +374,9 @@ PRODUCTS = [
     {
         "name": "Acrylic File Sorter",
         "slug": "acrylic-file-sorter",
-        "sku": "PN-OF-002",
+        "sku": "SY-OF-002",
         "category": "office-supplies",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "23.50",
         "cost": "9.00",
         "stock": 25,
@@ -393,7 +393,7 @@ PRODUCTS = [
     {
         "name": "Soft-Grip Stapler, Sage",
         "slug": "sage-stapler",
-        "sku": "PN-OF-003",
+        "sku": "SY-OF-003",
         "category": "office-supplies",
         "brand": "Plus",
         "price": "14.00",
@@ -413,9 +413,9 @@ PRODUCTS = [
     {
         "name": "Binder Clips & Paper Clips Set",
         "slug": "binder-clip-set",
-        "sku": "PN-OF-004",
+        "sku": "SY-OF-004",
         "category": "office-supplies",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "7.50",
         "cost": "2.10",
         "stock": 150,
@@ -432,9 +432,9 @@ PRODUCTS = [
     {
         "name": "Canvas Pencil Case, Clay",
         "slug": "canvas-pencil-case",
-        "sku": "PN-SC-001",
+        "sku": "SY-SC-001",
         "category": "school-supplies",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "15.50",
         "cost": "5.20",
         "stock": 47,
@@ -452,7 +452,7 @@ PRODUCTS = [
     {
         "name": "A4 Exercise Books (5-Pack)",
         "slug": "exercise-books-5pack",
-        "sku": "PN-SC-002",
+        "sku": "SY-SC-002",
         "category": "school-supplies",
         "brand": "Oxford",
         "price": "9.00",
@@ -472,7 +472,7 @@ PRODUCTS = [
     {
         "name": "Kids' Colored Pencils (36)",
         "slug": "kids-colored-pencils",
-        "sku": "PN-SC-003",
+        "sku": "SY-SC-003",
         "category": "school-supplies",
         "brand": "Faber-Castell",
         "price": "17.00",
@@ -494,7 +494,7 @@ PRODUCTS = [
     {
         "name": "Student Geometry Set",
         "slug": "student-geometry-set",
-        "sku": "PN-SC-004",
+        "sku": "SY-SC-004",
         "category": "school-supplies",
         "brand": "Helix",
         "price": "8.50",
@@ -513,9 +513,9 @@ PRODUCTS = [
     {
         "name": "Cotton Paper Letter Set",
         "slug": "cotton-letter-set",
-        "sku": "PN-PP-001",
+        "sku": "SY-PP-001",
         "category": "paper-products",
-        "brand": "PaperNest Atelier",
+        "brand": "Sanyo Atelier",
         "price": "18.00",
         "compare": "22.00",
         "cost": "6.80",
@@ -535,9 +535,9 @@ PRODUCTS = [
     {
         "name": "Kraft Gift Wrap & Tags",
         "slug": "kraft-gift-wrap",
-        "sku": "PN-PP-002",
+        "sku": "SY-PP-002",
         "category": "paper-products",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "12.50",
         "cost": "4.00",
         "stock": 62,
@@ -554,9 +554,9 @@ PRODUCTS = [
     {
         "name": "Deckle Edge Note Cards (20)",
         "slug": "deckle-note-cards",
-        "sku": "PN-PP-003",
+        "sku": "SY-PP-003",
         "category": "paper-products",
-        "brand": "PaperNest Atelier",
+        "brand": "Sanyo Atelier",
         "price": "14.00",
         "cost": "5.20",
         "stock": 21,
@@ -574,7 +574,7 @@ PRODUCTS = [
     {
         "name": "Walnut Desk Tray",
         "slug": "walnut-desk-tray",
-        "sku": "PN-DA-001",
+        "sku": "SY-DA-001",
         "category": "desk-accessories",
         "brand": "Grain & Co.",
         "price": "42.00",
@@ -595,7 +595,7 @@ PRODUCTS = [
     {
         "name": "Ceramic Pen Pot, Cream",
         "slug": "ceramic-pen-pot",
-        "sku": "PN-DA-002",
+        "sku": "SY-DA-002",
         "category": "desk-accessories",
         "brand": "Clay Studio",
         "price": "19.00",
@@ -615,9 +615,9 @@ PRODUCTS = [
     {
         "name": "Felt Desk Mat, Moss",
         "slug": "felt-desk-mat",
-        "sku": "PN-DA-003",
+        "sku": "SY-DA-003",
         "category": "desk-accessories",
-        "brand": "PaperNest Studio",
+        "brand": "Sanyo Studio",
         "price": "36.00",
         "compare": "42.00",
         "cost": "14.00",
@@ -636,7 +636,7 @@ PRODUCTS = [
     {
         "name": "Brass Page Clips (Set of 6)",
         "slug": "brass-page-clips",
-        "sku": "PN-DA-004",
+        "sku": "SY-DA-004",
         "category": "desk-accessories",
         "brand": "House of Brass",
         "price": "8.00",
@@ -655,7 +655,7 @@ PRODUCTS = [
 ]
 
 CUSTOMERS = [
-    ("customer@papernest.com", "Maya Thapa", "Customer@12345", "Kathmandu", "Bagmati", "44600", "Sunrise Lane 12"),
+    ("customer@sanyo.com", "Maya Thapa", "Customer@12345", "Kathmandu", "Bagmati", "44600", "Sunrise Lane 12"),
     ("noah@example.com", "Noah Bennett", "Customer@12345", "Pokhara", "Gandaki", "33700", "Lakeside Road 8"),
     ("aisha@example.com", "Aisha Khan", "Customer@12345", "Lalitpur", "Bagmati", "44700", "Patan Court 4"),
 ]
@@ -705,7 +705,7 @@ def placeholder_image(name: str) -> ContentFile:
         font_big = ImageFont.load_default()
         font_small = ImageFont.load_default()
     draw.text((500, 650), initials, fill="#2f5d50", font=font_big, anchor="mm")
-    draw.text((500, 750), "PAPERNEST", fill="#8b6b4a", font=font_small, anchor="mm")
+    draw.text((500, 750), "SANYO", fill="#8b6b4a", font=font_small, anchor="mm")
     buffer = io.BytesIO()
     img.save(buffer, format="JPEG", quality=90)
     return ContentFile(buffer.getvalue(), name=f"{name}.jpg")
@@ -725,7 +725,7 @@ def attach_image(instance, filename, alt_text, is_primary=True):
 
 
 class Command(BaseCommand):
-    help = "Create the PaperNest demo catalog, accounts and order history."
+    help = "Create the Sanyo demo catalog, accounts and order history."
 
     def add_arguments(self, parser):
         parser.add_argument(
@@ -747,7 +747,7 @@ class Command(BaseCommand):
         self._print_summary(admin, customers, products)
 
     def _create_admin(self):
-        email = "admin@papernest.com"
+        email = "admin@sanyo.com"
         admin, created = User.objects.get_or_create(
             email=email,
             defaults={
@@ -1019,13 +1019,13 @@ class Command(BaseCommand):
 
     def _order_number(self, created_at):
         while True:
-            number = f"PN-{created_at.strftime('%Y%m%d')}-{secrets.token_hex(3).upper()}"
+            number = f"SY-{created_at.strftime('%Y%m%d')}-{secrets.token_hex(3).upper()}"
             if not Order.objects.filter(order_number=number).exists():
                 return number
 
     def _print_summary(self, admin, customers, products):
         self.stdout.write("")
-        self.stdout.write(self.style.SUCCESS("PaperNest demo data is ready."))
+        self.stdout.write(self.style.SUCCESS("Sanyo demo data is ready."))
         self.stdout.write(f"  Administrator: {admin.email} / Admin@12345")
         self.stdout.write(f"  Customer:      {customers[0].email} / Customer@12345")
         self.stdout.write(f"  Products:      {Product.objects.count()}")
